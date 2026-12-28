@@ -6,10 +6,12 @@
  * LCD D5 pin do digital pin 4
  * LCD D6 pin do digital pin 3
  * LCD D7 pin do digital pin 2
- * LCD R/W pin do ground
- * LCD VSS pin do ground
+ * LCD R/W pin do GND
+ * LCD VSS pin do GND
  * LCD VCC pin do 5V
  * 10K resistor:
+ * LED+ do 5V
+ * LED- do GND
 
 */
 
