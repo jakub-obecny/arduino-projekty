@@ -45,7 +45,8 @@ void loop() {
   lcd.print("sekund");
 
   // do terminalu pise jen pri zmene poctu sekund
-  if (sekundy != posledniSekunda) {
+  
+    if (sekundy != posledniSekunda) {
     posledniSekunda = sekundy;
     Serial.print("ubehnuty cas: ");
     Serial.println(sekundy);
